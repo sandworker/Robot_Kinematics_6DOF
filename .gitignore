@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+*.egg-info/
+
+# CLion / CMake
+cmake-build-*/
+.idea/
